@@ -1,7 +1,7 @@
 // server/auth.js
 import pkg from 'jsonwebtoken';
 const { sign, verify } = pkg;
-const JWT_SECRET = 'your-super-secret-key'; // Use an environment variable in a real app!
+const JWT_SECRET = 'your-super-secret-key'; // Use environment variable in a real app!
 
 const generateToken = (payload) => {
   return sign(payload, JWT_SECRET, { expiresIn: '1d' });
